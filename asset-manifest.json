@@ -1,0 +1,23 @@
+{
+  "files": {
+    "main.css": "/KaremAutoGlass/static/css/main.d4befcd9.css",
+    "main.js": "/KaremAutoGlass/static/js/main.9e016298.js",
+    "static/js/453.2224e85a.chunk.js": "/KaremAutoGlass/static/js/453.2224e85a.chunk.js",
+    "static/media/hero.jpg": "/KaremAutoGlass/static/media/hero.d73f949e986c96604469.jpg",
+    "static/media/hero2.jpg": "/KaremAutoGlass/static/media/hero2.5f56f0be744f13a319e1.jpg",
+    "static/media/c1.jpg": "/KaremAutoGlass/static/media/c1.fdd595aa86a420cd9863.jpg",
+    "static/media/bootstrap-icons.woff?": "/KaremAutoGlass/static/media/bootstrap-icons.1295669cd4e305c97f2c.woff",
+    "static/media/bootstrap-icons.woff2?": "/KaremAutoGlass/static/media/bootstrap-icons.92ea18a81d737146ff04.woff2",
+    "static/media/about.jpg": "/KaremAutoGlass/static/media/about.509fb184b8e818142dbf.jpg",
+    "static/media/c2.jpg": "/KaremAutoGlass/static/media/c2.1fe21f5d01da5b63629c.jpg",
+    "static/media/logo.svg": "/KaremAutoGlass/static/media/logo.6ce24c58023cc2f8fd88fe9d219db6c6.svg",
+    "index.html": "/KaremAutoGlass/index.html",
+    "main.d4befcd9.css.map": "/KaremAutoGlass/static/css/main.d4befcd9.css.map",
+    "main.9e016298.js.map": "/KaremAutoGlass/static/js/main.9e016298.js.map",
+    "453.2224e85a.chunk.js.map": "/KaremAutoGlass/static/js/453.2224e85a.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d4befcd9.css",
+    "static/js/main.9e016298.js"
+  ]
+}
