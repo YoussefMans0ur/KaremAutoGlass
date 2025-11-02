@@ -11,3 +11,104 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+
+
+
+nav a{
+  color: #b30000 !important;
+}
+
+.btn-reserve {
+  background-color: #b30000 !important;
+  color: #fff !important;
+  border: 2px solid #b30000 !important;
+}
+
+.btn-reserve:hover {
+background-color: #900303 !important;
+}
+
+.btn-contact {
+  background: transparent;
+  color: #fff !important;
+  border: 2px solid #fff !important;
+}
+
+.btn-contact:hover {
+  background-color: #b30000 !important;
+  color: #fff !important;
+  border: 2px solid #b30000 !important;
+}
+
+
+.btn-service-section {
+  background-color: #b30000 !important;
+  color: #fff !important;
+  border: 2px solid #b30000 !important;
+}
+
+.btn-service-section:hover {
+background-color: #900303 !important;
+}
+
+
+
+
+
+
+.overlay-text {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: rgba(179, 0, 0, 0.9);
+  color: #fff;
+  padding: 5px 12px;
+  border-radius: 8px;
+  font-weight: bold;
+  font-size: 0.9rem;
+}
+
+.overlay-text.after {
+  left: unset;
+  right: 10px;
+  background: rgba(255, 255, 255, 0.9);
+  color: #b30000;
+}
+
+.card:hover img {
+  transform: scale(1.05);
+  transition: transform 0.5s ease;
+}
+
+
+
+/* في App.css أو Reviews.css */
+.card:hover {
+  transform: translateY(-5px);
+  transition: transform 0.3s;
+}
+
+
+.custom-swiper .swiper-pagination-bullet {
+  background: #b30000;
+  opacity: 0.6;
+  transition: all 0.3s ease;
+}
+
+.custom-swiper .swiper-pagination-bullet-active {
+  background: #ff4d4d;
+  opacity: 1;
+  transform: scale(1.2);
+}
+
+.custom-swiper .swiper-button-prev,
+.custom-swiper .swiper-button-next {
+  color: #b30000;
+  transition: all 0.3s ease;
+}
+
+.custom-swiper .swiper-button-prev:hover,
+.custom-swiper .swiper-button-next:hover {
+  color: #ff4d4d;
+  transform: scale(1.1);
+}
